@@ -4,7 +4,7 @@
 
 Trabajo donde se cruzan el arte 3D, la animación y la tecnología interactiva: diseño personajes, construyo escenarios y desarrollo mis propias herramientas para automatizar lo repetitivo.
 
-🌐 **Portafolio:** [[alex0ln.github.io](https://alex0ln.github.io/Portafolio-2026/)]
+🌐 **Portafolio:** [alex0ln.github.io](https://alex0ln.github.io/Portafolio-2026/)
 
 ### 🚀 Proyectos destacados
 - **Face Tracker:** addon de Blender que transfiere tus gestos faciales a un personaje 3D usando la cámara.
